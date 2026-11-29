@@ -71,8 +71,20 @@ select { color: var(--ink); background: #080f1c; border: 1px solid #69809a; padd
   .results div { padding: 8px; }
 }
 </style>
-</head>
-<body>
+<style id="mv-navigation-style">
+.mv-sitebar{position:relative;z-index:50;display:block;background:#10283f;color:#fff;border-bottom:2px solid #efc568;font:16px/1.5 system-ui,sans-serif;text-align:left;width:100%;box-sizing:border-box}
+.mv-sitebar *{box-sizing:border-box}.mv-sitebar .mv-nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;max-width:1200px;margin:0 auto;padding:14px 20px;background:transparent;color:inherit;border:0;box-shadow:none;position:static;width:100%}
+.mv-sitebar .mv-nav a,.mv-sitebar summary{display:block;color:#fff;font:inherit;text-decoration:none;border:0;background:transparent;border-radius:8px;padding:8px 10px;margin:0;white-space:normal}
+.mv-sitebar .mv-nav a:hover,.mv-sitebar summary:hover,.mv-sitebar a[aria-current="page"]{background:#284660;color:#ffe2a0}.mv-sitebar a:focus-visible,.mv-sitebar summary:focus-visible{outline:3px solid #f2c66d;outline-offset:3px}
+.mv-sitebar .mv-nav .mv-brand{font-weight:850;font-size:1.15rem;letter-spacing:.04em;color:#ffe2a0;margin-right:auto;padding-left:0}
+.mv-sitebar .mv-menu{position:relative;margin:0;padding:0;border:0;background:transparent;color:inherit;width:auto}.mv-sitebar summary{cursor:pointer;list-style:revert}.mv-sitebar summary::marker{color:#efc568}
+.mv-sitebar .mv-menu-links{position:absolute;top:100%;right:0;display:grid;grid-template-columns:repeat(2,minmax(190px,1fr));gap:4px;background:#10283f;border:1px solid #58718a;border-radius:12px;padding:10px;box-shadow:0 12px 30px #0004;width:max-content;max-width:90vw;z-index:60}
+.mv-sitebar .mv-menu:not([open]) .mv-menu-links{display:none}.mv-local-links{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;max-width:1200px;margin:0 auto;font:16px/1.5 system-ui,sans-serif}.mv-local-links a{color:inherit;text-decoration:underline}
+body>header,body>header.top{position:relative!important;top:auto!important}
+.mv-author-footer{display:block!important;position:static!important;clear:both;text-align:center!important;padding:24px 16px!important;margin:28px 0 0!important;font:italic 700 16px/1.5 system-ui,sans-serif!important;color:inherit!important;background:transparent!important;border:0!important;box-shadow:none!important;width:100%!important;height:auto!important}
+@media(max-width:650px){.mv-sitebar .mv-nav{gap:6px;padding:10px 12px}.mv-sitebar .mv-nav .mv-brand{width:100%;margin:0}.mv-sitebar .mv-nav a,.mv-sitebar summary{padding:8px;font-size:14px}.mv-sitebar .mv-menu-links{position:static;grid-template-columns:1fr;width:100%;max-width:none;box-shadow:none;margin-top:6px}.mv-sitebar .mv-menu[open]{width:100%;order:5}.mv-sitebar .mv-menu-links a{font-size:16px}}
+</style></head>
+<body><div class="mv-sitebar"><nav class="mv-nav" aria-label="Головна навігація"><a class="mv-brand" href="/movosvit/">МОВОСВІТ</a><a href="/movosvit/">Головна</a><a href="/movosvit/#classes">Класи</a><details class="mv-menu"><summary>Навчальні простори</summary><div class="mv-menu-links"><a href="/movosvit/detective/">Мовний детектив</a><a href="/movosvit/laboratory/">Мовна лабораторія</a><a href="/movosvit/games/">Мовна ігротека</a><a href="/movosvit/grammar/">Жива граматика</a><a href="/movosvit/text-workshop/">Майстерня тексту</a><a href="/movosvit/quests/">Мовні квести</a><a href="/movosvit/games/adventures/" aria-current="page">Мовні пригоди</a><a href="/movosvit/tests/">Тестова майстерня</a><a href="/movosvit/learningapps/">LearningApps</a></div></details><a href="/movosvit/movna-skarbnytsia/">Методична скарбничка</a></nav></div>
 <header><strong>МОВОСВІТ</strong> · Інтерактивні мовні пригоди</header>
 <main>
   <section class="intro" id="intro" aria-labelledby="title">
@@ -120,7 +132,7 @@ select { color: var(--ink); background: #080f1c; border: 1px solid #69809a; padd
     </div>
   </section>
 </main>
-<footer>Створено © Лариса Мукомела</footer>
+<footer class="mv-author-footer"><strong><em>Створено © Лариса Мукомела</em></strong></footer>
 <script>
 const game = {
   "finish": "Усі переправи відновлено. Міський літопис доправлено до бібліотеки на іншому березі.",
