@@ -1,7 +1,7 @@
 [
   {
     "id": "01-prolog",
-    "title": "Таємниця десяти книжок",
+    "title": "Таємниця десяти книг",
     "topic": "Пролог",
     "pages": 3,
     "number": 0,
@@ -48,20 +48,20 @@
     "cover": "books/06-diieslovo/01.webp"
   },
   {
-    "id": "07-chastka",
-    "title": "Таємниця маленьких чарівних слів",
-    "topic": "Частка",
-    "pages": 8,
-    "number": 6,
-    "cover": "books/07-chastka/01.webp"
-  },
-  {
     "id": "08-pryslivnyk",
     "title": "Таємниця загублених стежок",
     "topic": "Прислівник",
     "pages": 8,
-    "number": 7,
+    "number": 6,
     "cover": "books/08-pryslivnyk/01.webp"
+  },
+  {
+    "id": "10-pryimennyk",
+    "title": "Таємниця невидимих мостів",
+    "topic": "Прийменник",
+    "pages": 8,
+    "number": 7,
+    "cover": "books/10-pryimennyk/01.webp"
   },
   {
     "id": "09-spoluchnyk",
@@ -72,12 +72,12 @@
     "cover": "books/09-spoluchnyk/01.webp"
   },
   {
-    "id": "10-pryimennyk",
-    "title": "Таємниця невидимих мостів",
-    "topic": "Прийменник",
+    "id": "07-chastka",
+    "title": "Таємниця маленьких чарівних слів",
+    "topic": "Частка",
     "pages": 8,
     "number": 9,
-    "cover": "books/10-pryimennyk/01.webp"
+    "cover": "books/07-chastka/01.webp"
   },
   {
     "id": "11-vyhuk",
