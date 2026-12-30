@@ -2,3 +2,7 @@
 /* The complete panoramic illustration is visible; only the title is layered above it. */
 .hero{position:relative;display:block}.hero img{width:100%;height:auto;object-fit:contain}.hero-copy{position:absolute;left:3.4%;top:8%;width:26%;padding:0;text-shadow:0 2px 12px #091324}.hero-copy .brand{font-size:clamp(11px,1.3vw,14px);margin-bottom:8px}.hero h1{font-size:clamp(29px,3.4vw,44px);margin:0;line-height:1.08}
 @media(max-width:760px){.hero-copy{position:static;width:auto;padding:18px 12px;text-align:center}.hero h1{font-size:clamp(28px,6vw,39px)}.hero img{height:auto;max-height:none}.hero-copy .brand{margin-bottom:6px}}
+
+/* Covers of all morphology books share the same sizing, including dynamically added books. */
+.legacy-grid .series-cover img{display:block;width:100%;height:auto;max-height:460px;object-fit:contain;border-radius:0}
+@media(max-width:760px){.legacy-grid .series-cover img{max-height:390px}}
