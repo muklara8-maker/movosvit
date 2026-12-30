@@ -83,12 +83,12 @@ select { color: var(--ink); background: #080f1c; border: 1px solid #69809a; padd
 body>header,body>header.top{position:relative!important;top:auto!important}
 .mv-author-footer{display:block!important;position:static!important;clear:both;text-align:center!important;padding:24px 16px!important;margin:28px 0 0!important;font:italic 700 16px/1.5 system-ui,sans-serif!important;color:inherit!important;background:transparent!important;border:0!important;box-shadow:none!important;width:100%!important;height:auto!important}
 @media(max-width:650px){.mv-sitebar .mv-nav{gap:6px;padding:10px 12px}.mv-sitebar .mv-nav .mv-brand{width:100%;margin:0}.mv-sitebar .mv-nav a,.mv-sitebar summary{padding:8px;font-size:14px}.mv-sitebar .mv-menu-links{position:static;grid-template-columns:1fr;width:100%;max-width:none;box-shadow:none;margin-top:6px}.mv-sitebar .mv-menu[open]{width:100%;order:5}.mv-sitebar .mv-menu-links a{font-size:16px}}
-</style></head>
-<body><div class="mv-sitebar"><nav class="mv-nav" aria-label="Головна навігація"><a class="mv-brand" href="/movosvit/">МОВОСВІТ</a><a href="/movosvit/">Головна</a><a href="/movosvit/#classes">Класи</a><details class="mv-menu"><summary>Навчальні простори</summary><div class="mv-menu-links"><a href="/movosvit/detective/">Мовний детектив</a><a href="/movosvit/laboratory/">Мовна лабораторія</a><a href="/movosvit/games/">Мовна ігротека</a><a href="/movosvit/grammar/">Жива граматика</a><a href="/movosvit/text-workshop/">Майстерня тексту</a><a href="/movosvit/quests/">Мовні квести</a><a href="/movosvit/games/adventures/" aria-current="page">Мовні пригоди</a><a href="/movosvit/tests/">Тестова майстерня</a><a href="/movosvit/learningapps/">LearningApps</a></div></details><a href="/movosvit/movna-skarbnytsia/">Методична скарбничка</a></nav></div>
+</style><style>.adventure-return{display:flex;justify-content:flex-start;margin:0 0 16px;}.adventure-return a,.catalogue-jump{display:inline-flex;align-items:center;padding:10px 16px;border:1px solid #70cbd7;border-radius:11px;background:#16435c;color:#f0fcff;font-weight:700;text-decoration:none;min-height:44px;box-sizing:border-box}.adventure-return a:hover,.catalogue-jump:hover{background:#27657d}.adventure-return a:focus-visible,.catalogue-jump:focus-visible{outline:3px solid #ffd36e;outline-offset:3px}.adventure-return.bottom{margin:20px 0 0;justify-content:center}@media print{.adventure-return,.catalogue-jump{display:none!important}}</style></head>
+<body><div class="mv-sitebar"><nav class="mv-nav" aria-label="Головна навігація"><a class="mv-brand" href="/movosvit/">МОВОСВІТ</a><a href="/movosvit/">Головна</a><a href="/movosvit/#classes">Класи</a><details class="mv-menu"><summary>Навчальні простори</summary><div class="mv-menu-links"><a href="/movosvit/detective/">Мовний детектив</a><a href="/movosvit/laboratory/">Мовна лабораторія</a><a href="/movosvit/games/">Мовна ігротека</a><a href="/movosvit/grammar/">Жива граматика</a><a href="/movosvit/text-workshop/">Майстерня тексту</a><a href="/movosvit/games/adventures/" aria-current="page">Мовні квести й пригоди</a><a href="/movosvit/tests/">Тестова майстерня</a><a href="/movosvit/learningapps/">LearningApps</a></div></details><a href="/movosvit/movna-skarbnytsia/">Методична скарбничка</a></nav></div>
 <header><strong>МОВОСВІТ</strong> · Інтерактивні мовні пригоди</header>
-<main>
+<main><div class="adventure-return"><a href="../">← До каталогу квестів і пригод</a></div>
   <section class="intro" id="intro" aria-labelledby="title">
-    <img src="cover-v2.png" alt="Діти порівнюють зоряні карти в обсерваторії з великим телескопом">
+    <img src="cover.webp" alt="Юні дослідники біля телескопа під зоряним небом обсерваторії">
     <div class="stack">
       <p class="kicker">8 клас · 12 завдань</p>
       <h1 id="title">Обсерваторія речень</h1>
@@ -131,7 +131,7 @@ body>header,body>header.top{position:relative!important;top:auto!important}
       <button class="secondary" id="again" type="button">Грати знову</button>
     </div>
   </section>
-</main>
+<div class="adventure-return bottom"><a href="../">← До каталогу квестів і пригод</a></div></main>
 <footer class="mv-author-footer"><strong><em>Створено © Лариса Мукомела</em></strong></footer>
 <script>
 const game = {
@@ -153,7 +153,7 @@ const game = {
             0
           ],
           "hint": "Головний член називає явище, а прикметник лише уточнює його ознаку.",
-          "explanation": "«Тиха ніч» — називне речення. Головний член «ніч» називає явище."
+          "explanation": "«Тиха ніч.» — називне односкладне речення: головний член «ніч» називає явище, а «тиха» — узгоджене означення."
         },
         {
           "kind": "choice",
@@ -167,8 +167,8 @@ const game = {
           "correct": [
             0
           ],
-          "hint": "Знайди речення, де названо і того, хто виконує дію, і саму дію.",
-          "explanation": "«Місяць» — підмет, «сходить» — присудок. Це двоскладне речення."
+          "hint": "Знайди речення, у якому є підмет і присудок: що? що робить?",
+          "explanation": "У реченні «Над містом сходить місяць» є підмет «місяць» і присудок «сходить». Це двоскладне речення."
         },
         {
           "kind": "match",
@@ -189,7 +189,7 @@ const game = {
             2
           ],
           "hint": "З’ясуй, чи є підмет із присудком, чи достатньо одного головного члена.",
-          "explanation": "«Тиша» називає явище, «сутеніє» передає стан без виконавця, а «зорі мерехтять» має два головні члени."
+          "explanation": "«Ранкова тиша.» — називне: головний член «тиша». «Надворі сутеніє.» — безособове: головний член «сутеніє». «Зорі мерехтять.» — двоскладне: підмет «зорі», присудок «мерехтять»."
         }
       ]
     },
@@ -209,7 +209,7 @@ const game = {
             0
           ],
           "hint": "У якому реченні форма дієслова вказує, що дію виконуємо ми?",
-          "explanation": "Форма «стежимо» вказує на першу особу множини — ми."
+          "explanation": "У реченні «Стежимо за рухом планет» головний член «стежимо» виражений дієсловом першої особи множини теперішнього часу. Діяч зрозумілий із форми дієслова — ми, тому речення означено-особове."
         },
         {
           "kind": "multi",
@@ -226,7 +226,7 @@ const game = {
             1
           ],
           "hint": "Діячів можна уявити, але їх не названо й із форми дієслова не можна визначити, хто саме діє.",
-          "explanation": "«Перевірили» й «обговорюють» указують на дії невизначених осіб. У реченні про майстрів діячів названо."
+          "explanation": "«У залі перевірили прилади» й «У сусідній кімнаті обговорюють відкриття» — неозначено-особові: головні члени виражені відповідно формою множини минулого часу й формою третьої особи множини теперішнього часу; діячів не названо. У реченні «Майстри перевірили прилади» є підмет «майстри», тому воно двоскладне."
         },
         {
           "kind": "choice",
@@ -241,7 +241,7 @@ const game = {
             0
           ],
           "hint": "Зверни увагу на вислів, у якому дія стосується будь-кого, а головний член виражено особовою формою дієслова.",
-          "explanation": "У вислові «Без праці не витягнеш і рибки зі ставка» форма другої особи передає узагальнений досвід."
+          "explanation": "«Правди від людей не сховаєш» — узагальнено-особове речення. Головний член «не сховаєш» виражений дієсловом другої особи однини майбутнього часу; висловлена думка стосується будь-якої людини, а не конкретного співрозмовника."
         }
       ]
     },
@@ -264,7 +264,7 @@ const game = {
             2
           ],
           "hint": "У безособовому реченні стан або дія подані без підмета.",
-          "explanation": "«Похолодало», «тихо» та «залило» передають стан або дію без підмета. Слово «дорогу» є додатком."
+          "explanation": "«На світанку похолодало», «У кімнаті тихо», «Дорогу залило дощем» — безособові: «похолодало», «тихо», «залило» є головними членами, дія або стан подані незалежно від діяча. «Дорогу» — додаток, а не підмет."
         },
         {
           "kind": "choice",
@@ -279,7 +279,7 @@ const game = {
             0
           ],
           "hint": "Шукай речення, яке лише називає явище й уточнює його ознаку.",
-          "explanation": "Головний член «спалах» називає явище, а «яскравий» — його ознаку."
+          "explanation": "«Яскравий спалах.» — називне односкладне речення. Головний член «спалах» називає явище, а «яскравий» — узгоджене означення. У реченні «За вікном спалахнуло» головний член безособовий."
         },
         {
           "kind": "match",
@@ -303,7 +303,7 @@ const game = {
             3
           ],
           "hint": "У перших двох реченнях визнач, що форма дієслова повідомляє про виконавця. У решті розрізни стан і назву явища.",
-          "explanation": "«Відчиніть» звернене до вас. Хто споруджує, не названо. «Морозно» передає стан, а «ранок» називає явище."
+          "explanation": "«Відчиніть купол.» — означено-особове: форма наказового способу другої особи множини. «Поблизу споруджують вежу.» — неозначено-особове: форма третьої особи множини, діячів не названо. «Надворі морозно.» — безособове: стан без діяча. «Морозний ранок.» — називне: головний член «ранок»."
         }
       ]
     },
@@ -312,7 +312,7 @@ const game = {
       "tasks": [
         {
           "kind": "choice",
-          "prompt": "У якому реченні пропущено присудок, який можна відновити з попередньої частини?",
+          "prompt": "У якому складному реченні є неповна частина, у якій пропущено присудок, відновлюваний з попередньої частини?",
           "options": [
             "Оленка записує час, а Марко — напрямок.",
             "Записую час.",
@@ -322,8 +322,8 @@ const game = {
           "correct": [
             0
           ],
-          "hint": "Зверни увагу на тире. Яке дієслово можна поставити на його місці?",
-          "explanation": "У частині «а Марко — напрямок» пропущено присудок «записує». Це неповна двоскладна частина."
+          "hint": "Зверни увагу на тире: яке дієслово можна відновити в другій частині?",
+          "explanation": "«Оленка записує час, а Марко — напрямок.» — складносурядне речення. У другій, неповній двоскладній частині пропущено присудок «записує», який відновлюємо з першої частини. На місці пропуску стоїть тире."
         },
         {
           "kind": "match",
@@ -344,7 +344,7 @@ const game = {
             2
           ],
           "hint": "Розрізни пораду для кожного, дію конкретного «ми» та дію неназваних людей.",
-          "explanation": "Перше речення передає загальну пораду, друге має виконавця «ми», у третьому діячів не названо."
+          "explanation": "«Згаяного часу й конем не доженеш.» — узагальнено-особове: висловлена думка стосується кожного. «Стежимо за горизонтом.» — означено-особове: перша особа множини (ми). «Оголосили початок спостережень.» — неозначено-особове: форма множини минулого часу, діячів не названо."
         },
         {
           "kind": "choice",
@@ -359,7 +359,7 @@ const game = {
             0
           ],
           "hint": "Поміркуй, чи слово «мені» є підметом. У якому воно відмінку?",
-          "explanation": "«Мені» стоїть у давальному відмінку. «Не спиться» — головний член безособового речення."
+          "explanation": "«Мені не спиться.» — безособове речення. «Не спиться» — головний член; «мені» — додаток у давальному відмінку, а не підмет."
         }
       ]
     }
