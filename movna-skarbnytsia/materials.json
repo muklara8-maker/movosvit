@@ -557,6 +557,19 @@
     "subtype": "",
     "type": "link",
     "url": "https://muklara8-maker.github.io/movosvit/mandrivka-krainoiu-sliv/",
-    "preview": ""
+    "preview": "uploads/mandrivka-cover.png"
+  },
+  {
+    "id": "local-0a04aee6-a57f-4709-9fe2-1b52a571c293",
+    "kind": "visuals",
+    "grade": 6,
+    "title": "Іменник як частина мови",
+    "topic": "Іменник",
+    "description": "Ілюстроване пояснення правила, граматичні ознаки іменника та п’ять наочних прикладів. Формат А4.",
+    "subtype": "Інфографіка",
+    "type": "image",
+    "url": "uploads/local-0a04aee6-a57f-4709-9fe2-1b52a571c293-e07788fc-672d-479d-8df0-bf7404ae78e5.png",
+    "preview": "uploads/cover-local-0a04aee6-a57f-4709-9fe2-1b52a571c293-c868003d-b037-4e89-841d-29daad22a955.png",
+    "format": "image"
   }
 ]
