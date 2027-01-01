@@ -1,0 +1,122 @@
+[
+  {
+    "n": 0,
+    "title": "Таємниця замкненої скарбниці",
+    "topic": "Вступ до лексикології",
+    "pages": 3,
+    "pdf": "books/00/book.pdf",
+    "cover": "books/00/cover.webp"
+  },
+  {
+    "n": 1,
+    "title": "Таємниця слів без значення",
+    "topic": "Лексичне значення. Тлумачний словник",
+    "pages": 8,
+    "pdf": "books/01/book.pdf",
+    "cover": "books/01/cover.webp"
+  },
+  {
+    "n": 2,
+    "title": "Таємниця багатоликого кристала",
+    "topic": "Однозначні й багатозначні слова",
+    "pages": 8,
+    "pdf": "books/02/book.pdf",
+    "cover": "books/02/cover.webp"
+  },
+  {
+    "n": 3,
+    "title": "Таємниця золотого пензля",
+    "topic": "Пряме й переносне значення",
+    "pages": 8,
+    "pdf": "books/03/book.pdf",
+    "cover": "books/03/cover.webp"
+  },
+  {
+    "n": 4,
+    "title": "Таємниця саду споріднених барв",
+    "topic": "Синоніми",
+    "pages": 8,
+    "pdf": "books/04/book.pdf",
+    "cover": "books/04/cover.webp"
+  },
+  {
+    "n": 5,
+    "title": "Таємниця двох протилежних королівств",
+    "topic": "Антоніми",
+    "pages": 8,
+    "pdf": "books/05/book.pdf",
+    "cover": "books/05/cover.webp"
+  },
+  {
+    "n": 6,
+    "title": "Таємниця однакових масок",
+    "topic": "Омоніми",
+    "pages": 8,
+    "pdf": "books/06/book.pdf",
+    "cover": "books/06/cover.webp"
+  },
+  {
+    "n": 7,
+    "title": "Таємниця оманливих дзеркал",
+    "topic": "Пароніми",
+    "pages": 8,
+    "pdf": "books/07/book.pdf",
+    "cover": "books/07/cover.webp"
+  },
+  {
+    "n": 8,
+    "title": "Таємниця переплутаних послань",
+    "topic": "Лексичні помилки",
+    "pages": 8,
+    "pdf": "books/08/book.pdf",
+    "cover": "books/08/cover.webp"
+  },
+  {
+    "n": 9,
+    "title": "Таємниця родинного дерева слів",
+    "topic": "Власне українські та запозичені слова",
+    "pages": 8,
+    "pdf": "books/09/book.pdf",
+    "cover": "books/09/cover.webp"
+  },
+  {
+    "n": 10,
+    "title": "Таємниця зачиненої вежі часу",
+    "topic": "Застарілі слова й неологізми",
+    "pages": 8,
+    "pdf": "books/10/book.pdf",
+    "cover": "books/10/cover.webp"
+  },
+  {
+    "n": 11,
+    "title": "Таємниця різноголосих земель",
+    "topic": "Загальновживані й діалектні слова",
+    "pages": 8,
+    "pdf": "books/11/book.pdf",
+    "cover": "books/11/cover.webp"
+  },
+  {
+    "n": 12,
+    "title": "Таємниця міста майстрів",
+    "topic": "Професійні слова й терміни",
+    "pages": 8,
+    "pdf": "books/12/book.pdf",
+    "cover": "books/12/cover.webp"
+  },
+  {
+    "n": 13,
+    "title": "Таємниця двох залів палацу",
+    "topic": "Стилістичне забарвлення лексики",
+    "pages": 8,
+    "pdf": "books/13/book.pdf",
+    "cover": "books/13/cover.webp"
+  },
+  {
+    "n": 14,
+    "title": "Таємниця відродженої скарбниці",
+    "topic": "Узагальнення знань",
+    "pages": 8,
+    "pdf": "books/14/book.pdf",
+    "cover": "books/14/cover.webp"
+  }
+]
